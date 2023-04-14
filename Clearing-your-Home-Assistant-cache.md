@@ -1,4 +1,4 @@
-Clearing Home Assistant is not as easy as you might think. But here's a guide.
+**Clearing Home Assistant is not as easy as you might think. But here's a guide.**
 
 ## Desktop Google Chrome
 - Navigate to the page
