@@ -1,4 +1,3 @@
-# Clearing Home Assistant cache
 Clearing Home Assistant is not as easy as you might think. But here's a guide.
 
 ## Desktop Google Chrome
